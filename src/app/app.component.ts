@@ -5,7 +5,7 @@ import { ProductosComponent } from "./components/productos/productos.component";
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet, ProductosComponent],
+  imports: [ProductosComponent],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css'
 })
